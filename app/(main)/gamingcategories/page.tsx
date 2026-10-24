@@ -4,7 +4,7 @@ import { Badge } from "@/components/ui/badge"
 import { categories, games, type CategoryId } from "@/lib/games-data"
 import WaveBackground from "@/components/ui/waveBackground"
 import { GameCard } from "@/components/ui/game-card"
-import { ChevronDown, X } from "lucide-react"
+import { ArrowUpRight, ChevronDown, X } from "lucide-react"
 
 // Helper function to get color classes for filter chips
 function getColorClasses(color: string) {
@@ -206,6 +206,14 @@ export default function GamingCategoriesNewPage() {
           <p className="text-lg md:text-xl text-muted-foreground leading-relaxed">
             Some of our systems have undergone formal clinical evaluation. Others are exploratory tools currently being refined and studied.
           </p>
+          <a
+            href="https://kaylo.neurogati.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="editorial-button mt-4 inline-flex"
+          >
+            Visit Kaylo Gaming Platform <ArrowUpRight size={18} aria-hidden="true" />
+          </a>
         </div>
       </section>
 
