@@ -21,7 +21,7 @@ export default function NeuroshikshaPage() {
             It makes room for children to explore ideas, practise at their own pace and let their imagination lead.
           </p>
           <a
-            href="/neuroshiksha-app/index.html"
+            href="https://neuroshiksha.neurogati.com/"
             target="_blank"
             rel="noopener noreferrer"
             className={styles.openApp}
