@@ -42,7 +42,7 @@ export const NIRA_SITE_PAGES: SitePage[] = [
   { path: "/neurodiagnostics", label: "Diagnostics and Qumon-PD", keywords: ["qumon", "quamon", "parkinson", "diagnostic", "monitoring", "gait", "tremor", "clinical"] },
   { path: "/games", label: "Kaylo Gaming Platform", keywords: ["games", "gaming", "platform", "rehabilitation", "exergames", "therapy", "kaylo"] },
   { path: "/cp-clinic", label: "CP Clinic Platform", keywords: ["cp", "cerebral palsy", "clinic", "gait", "movement", "home monitoring", "clinical", "therapy", "pose estimation", "longitudinal", "motor monitoring"] },
-  { path: "/neuroshiksha", label: "Neuroshiksha foundational learning", keywords: ["neuroshiksha", "neurosiksha", "akshara", "children", "kids", "language", "tamil", "english", "math", "puzzles", "special education", "life skills", "foundational learning"] },
+  { path: "/neuroshiksha", label: "Neuroshiksha learning and story platforms", keywords: ["neuroshiksha", "neurosiksha", "akshara", "vale of tales", "veil of tales", "story corner", "audio stories", "children", "kids", "language", "hindi", "tamil", "telugu", "english", "foundational learning"] },
   { path: "/akshara-learning", label: "Akshara redirect to Neuroshiksha", keywords: ["akshara", "neuroshiksha", "children", "foundational learning"] },
   { path: "/assistivetech", label: "Assistive technology", keywords: ["assistive", "sparshbharati", "mudhrabharati", "nodtext", "braille", "accessibility", "sign language"] },
   { path: "/gamingcategories", label: "Kaylo Gaming Platform", keywords: ["games", "play", "kaylo", "posabets", "frosty", "dunk", "mandala", "sonic", "dart", "shoot froot"] },

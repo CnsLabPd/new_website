@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neuroshiksha · Educational apps for primary school children</title>
+<meta name="description" content="Explore Neuroshiksha’s educational apps for primary school children. Practise with Akshara or listen to stories with Vale of Tales.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&family=Noto+Sans+Devanagari:wght@600;700&family=Noto+Sans+Tamil:wght@600;700&family=Noto+Sans+Telugu:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/shared.css">
+<style>
+[lang="hi"]{font-family:"Noto Sans Devanagari",Nunito,sans-serif}
+[lang="ta"]{font-family:"Noto Sans Tamil",Nunito,sans-serif}
+[lang="te"]{font-family:"Noto Sans Telugu",Nunito,sans-serif}
+.top{position:absolute;left:0;right:0;top:0}
+section{position:relative}
+
+/* App constellation */
+.top .wrap{justify-content:flex-end}
+.sky .name{
+  display:inline-block;color:#ffdf82;text-decoration:none;
+  font:700 clamp(36px,3.7vw,60px)/1.15 Georgia,"Times New Roman",serif;
+  letter-spacing:.015em;margin-bottom:10px;
+  text-shadow:0 2px 0 #894517,0 0 18px #ffb32955,0 3px 6px #001449;
+}
+.sky{
+  text-align:center;color:white;padding:9vw 0 14vw;
+  background:#062268 url(images/sky.png) center/100% 100% no-repeat;
+  text-shadow:0 2px 6px #001449;
+}
+.sky h1{font:italic 700 clamp(36px,4.7vw,78px)/1.12 Georgia,"Times New Roman",serif;letter-spacing:-.025em;color:#fff9e7}
+.sky h1 span,.sky strong{color:#ffdc73}
+.sky p{margin:16px auto 0;max-width:min(640px,54vw);font-size:clamp(17px,1.6vw,23px);font-weight:600;text-wrap:balance}
+.sky p+p{margin-top:10px}
+@media(max-width:960px) and (min-width:701px){
+  .sky{padding:120px 0 160px}
+}
+@media(max-width:700px){
+  .sky{background-image:url(images/sky-mobile.png);padding:clamp(210px,49vw,295px) 0 clamp(190px,44vw,275px)}
+  .sky .name{font-size:clamp(32px,9vw,44px)}
+  .sky h1{font-size:clamp(29px,7.6vw,44px);text-wrap:balance}
+  .sky p{max-width:85%;font-size:18px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+
+/* ================= AKSHARA ================= */
+.ak{background:linear-gradient(180deg,#ffe9a8 0%,#ffd06b 100%);padding:120px 0 120px;overflow:hidden}
+.ak-intro{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;position:relative;z-index:2}
+@media(max-width:900px){.ak-intro{grid-template-columns:1fr;text-align:center}.ak-intro .ctas{justify-content:center}}
+.ak h2{font-size:clamp(60px,7vw,96px);margin-bottom:18px;color:var(--orange-deep)}
+.ak h2 .dot{color:var(--pink)}
+.motto{font:600 clamp(26px,3vw,36px)/1.2 Fredoka,sans-serif;color:var(--grape-deep);margin:6px 0 18px}
+.lead{font-size:20px;color:var(--ink-soft);font-weight:600;max-width:560px}
+.lead + .lead{margin-top:12px}
+@media(max-width:900px){.lead{margin-left:auto;margin-right:auto}}
+.ak-art{justify-self:center;width:min(480px,100%)}
+@media(min-width:901px){.ak-art{width:min(470px,100%)}}
+.ak-art .frame{border-radius:40px;overflow:hidden;border:10px solid #fff;transform:rotate(-2deg);box-shadow:0 22px 0 -6px rgba(232,106,0,.35)}
+.ak-art img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.letters{position:absolute;inset:0;pointer-events:none;z-index:1}
+.letters span{position:absolute;font:700 64px Fredoka,sans-serif;opacity:.9;animation:bob 5s ease-in-out infinite}
+@media(max-width:1100px){.letters{display:none}}
+.areas-head{margin:80px 0 24px;text-align:center}
+.areas-head h3{font-size:clamp(30px,3.6vw,44px)}
+.tiles{display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+@media(max-width:1000px){.tiles{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:640px){.tiles{grid-template-columns:1fr 1fr}}
+.tile{border-radius:26px;padding:22px 20px 24px;color:#fff;display:flex;flex-direction:column;gap:10px;transition:transform .2s}
+.tile:nth-child(odd){transform:rotate(-1.2deg)} .tile:nth-child(even){transform:rotate(1.2deg)}
+.tile:hover{transform:rotate(0) translateY(-6px)}
+.tile .ico{width:56px;height:56px;border-radius:18px;background:rgba(255,255,255,.25);display:grid;place-items:center}
+.tile .ico svg{width:34px;height:34px}
+.tile h4{font-size:21px} .tile p{font-size:15px;font-weight:600;opacity:.95}
+.t1{background:var(--orange);box-shadow:0 8px 0 var(--orange-deep)} .t2{background:var(--aqua);box-shadow:0 8px 0 var(--aqua-deep)}
+.t3{background:var(--pink);box-shadow:0 8px 0 var(--pink-deep)} .t4{background:var(--leaf);box-shadow:0 8px 0 var(--leaf-deep)}
+.t5{background:var(--grape);box-shadow:0 8px 0 var(--grape-deep)}
+.offers{display:grid;grid-template-columns:1.15fr 1fr;gap:24px;margin-top:56px}
+@media(max-width:900px){.offers{grid-template-columns:1fr}}
+.now{background:#fff;border-radius:30px;padding:24px;display:flex;gap:20px;align-items:center;box-shadow:0 9px 0 var(--orange-deep)}
+@media(max-width:560px){.now{flex-direction:column;text-align:center}}
+.now img{width:130px;flex:none;border-radius:20px;border:4px solid var(--orange)}
+.now .k{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:14px;color:var(--leaf-deep);background:var(--leaf-soft);padding:4px 12px;border-radius:999px}
+.now .k::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--leaf)}
+.now h4{font-size:24px;margin:8px 0 4px} .now p{font-size:16px;color:var(--ink-soft)} .now .btn{margin-top:12px}
+.soon{background:rgba(255,255,255,.55);border:3px dashed #fff;border-radius:30px;padding:24px 26px}
+.soon h4{font-size:24px;margin-bottom:6px} .soon > p{font-size:16px;color:var(--ink-soft);margin-bottom:14px}
+.soon .chips{margin-bottom:14px} .soon a{color:var(--pink-deep);font-weight:800}
+
+@media(min-width:901px){
+  .ak,.vt{display:flex;align-items:center}
+  .ak{min-height:max(560px,42vw);padding:60px 0}
+  .ak > .wrap{width:100%}
+  .vt-copy{margin-left:auto;text-align:right}
+  .vt .ctas{justify-content:flex-end}
+}
+
+/* Akshara full-bleed art */
+.ak{background:#f6ead3}
+.ak-bg{position:absolute;inset:0;background:url(images/ak-wide.jpg) 70% center/cover no-repeat}
+.ak-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,244,222,.94) 0%,rgba(255,244,222,.82) 34%,rgba(255,244,222,.25) 52%,transparent 62%)}
+.ak .wrap{position:relative;z-index:2}
+.ak-bottom{z-index:3}
+.ak > .wave-top{z-index:3}
+.ak-intro{grid-template-columns:minmax(0,520px) 1fr}
+@media(max-width:900px){
+  .ak{padding:0 0 70px}
+  .ak-bg{position:relative;inset:auto;width:100%;aspect-ratio:21/9;background-position:right center}
+  .ak-bg::after{display:none}
+  .ak-intro{grid-template-columns:1fr;padding-top:30px}
+}
+
+/* ================= VALE OF TALES ================= */
+.vt{background:#261a3f;display:flex;align-items:center;padding:60px 0;overflow:hidden}
+.vt-bg{position:absolute;inset:0;background:url(images/vot-story-corner.jpg) center top/cover no-repeat}
+@media(min-width:901px){
+  .vt{min-height:50vw}
+  .vt-bg{right:25%;transform:scaleX(-1);background-size:contain}
+  .vt-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#261a3f 0%,rgba(38,26,63,.85) 12%,transparent 39%)}
+}
+.vt .wrap{position:relative;z-index:2;width:100%}
+.vt-copy{position:relative;z-index:2}
+.vt-wave{z-index:3}
+.vt-bottom{z-index:3}
+.vt-wave svg{height:80px}
+.vt-copy{max-width:min(400px,30vw)}
+@media(max-width:1200px){.vt-copy{max-width:min(420px,36vw)}}
+.vt h2{font-size:clamp(46px,4.6vw,76px);line-height:1;text-wrap:balance;color:#ffd96a;text-shadow:0 5px 0 rgba(0,0,0,.25)}
+.vt h2 em{font-style:normal;color:#ff8fc0}
+.vt .say{font:600 clamp(22px,2.2vw,30px)/1.25 Fredoka,sans-serif;color:#fff;margin:8px 0 12px}
+.vt .lead{color:#efe7ff;font-weight:700;font-size:18px}
+@media(max-width:900px){
+  .vt-copy{max-width:none!important}
+  .vt{display:block;min-height:0;padding:0 0 70px;text-align:center}
+  .vt-bg{position:relative;inset:auto;width:100%;aspect-ratio:3/2;background-position:center}
+  .vt-bg::after{display:none}
+  .vt-copy{max-width:none;padding-top:36px}
+  .vt .ctas{justify-content:center}
+}
+
+/* ================= FOOTER ================= */
+.ftr{padding:0;background:#032e2c;color:white}
+.forest{
+  background:linear-gradient(transparent 42%,rgba(3,46,44,.24) 64%,#032e2c 100%),url(images/forest.png) center top/100% auto no-repeat;
+  padding:31vw 20px 4vw;min-height:50vw;display:grid;place-items:center;text-align:center;
+}
+.forest h2{font:italic bold clamp(27px,3.4vw,56px)/1.15 Georgia,serif;max-width:25ch;
+  color:#fff8d9;text-shadow:0 2px 5px #002923,0 0 14px #002923;text-wrap:balance}
+.forest span{color:#ffe089}
+@media(max-width:760px){
+  .forest{padding:45vw 20px 24px;background-size:100% 50vw,100% auto;background-repeat:no-repeat}
+}
+.ftr-main{padding-top:20px;overflow:hidden}
+.ftr .ftr-grid{align-items:start;display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:32px;padding-bottom:30px}
+@media(max-width:1050px){.ftr .ftr-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.ftr .ftr-grid{grid-template-columns:1fr}}
+.f-brand .brand{color:#fff} .f-brand .brand b{color:#fff7c2} .f-brand .brand .b2{color:#fff}
+.ftr .f-brand .logo{background:#ff8a1f;box-shadow:0 5px 0 #e86a00}
+.f-brand p{margin-top:14px;font-weight:600;max-width:340px;opacity:.95}
+.ftr h3{font-size:20px;margin-bottom:12px;color:#fff7c2}
+.ftr nav,.f-say{display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.ftr-main a{color:#fff;font-weight:800;text-decoration:none}
+.ftr-main a:hover{text-decoration:underline}
+.rocket{margin-top:10px;display:inline-flex;gap:8px;align-items:center;background:#fff;color:var(--ink)!important;padding:10px 16px;border-radius:16px;
+  box-shadow:0 5px 0 #25a453;transition:transform .2s}
+.rocket:hover{transform:translateY(-4px) rotate(-3deg);text-decoration:none!important}
+.legal{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;border-top:2px dashed rgba(255,255,255,.5);padding:16px 24px 22px;font-weight:700;font-size:15px}
+.legal a{margin-left:18px}
+</style>
+</head>
+<body>
+<a class="skip" href="#top">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <nav aria-label="Main"><a class="pill" href="#akshara">Browse apps</a></nav>
+  </div>
+</header>
+
+<main>
+<section class="sky" id="top" aria-labelledby="about">
+  <div class="wrap">
+    <a class="name" href="#top">Neuroshiksha</a>
+    <h1 id="about">Learn, play &amp; <span>imagine!</span></h1>
+    <p>Neuroshiksha is Neurogati’s collection of educational apps for primary school children.</p>
+    <p>Children can practise at their own pace with <strong>Akshara</strong> or listen to stories with <strong>Vale of Tales</strong>.</p>
+  </div>
+</section>
+
+<!-- ================= AKSHARA ================= -->
+<section class="ak" id="akshara">
+  <div class="ak-bg" role="img" aria-label="A mother and her young son learning together on a tablet in a sunny living room with bookshelves and plants"></div>
+  <div class="wrap">
+    <div class="ak-intro">
+      <div>
+        <h2>Akshara<span class="dot">.</span></h2>
+        <p class="lead">Pick an activity and work through it at your own pace.</p>
+        <p class="lead">Try it again for more practice, or choose something new.</p>
+        <div class="ctas">
+          <a class="btn orange" href="akshara-original.html">Open Akshara
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= VALE OF TALES ================= -->
+<section class="vt" id="vale-of-tales">
+<div class="vt-bg" role="img" aria-label="Story-world heroes at night: a girl with a lantern, a boy with a bow, a friendly goblin and ghost, a goddess and a winged serpent above a moonlit palace"></div>
+  <div class="wrap">
+    <div class="vt-copy">
+      <h2>Vale of <em>Tales</em></h2>
+      <p class="say">Ask me, and I’ll tell you a story.</p>
+      <p class="lead">Follow the lantern into folk tales, bedtime stories and adventures, all ready to hear aloud.</p>
+      <div class="ctas">
+        <a class="btn grape" href="https://valeoftales-neuroshiksha.neurogati.com/">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="5" height="7" rx="2"/><rect x="16" y="14" width="5" height="7" rx="2"/></svg>
+          Open Vale of Tales</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ftr">
+  <div class="forest">
+    <h2>Every day, a new way to <span>learn</span> and <span>grow</span>!</h2>
+  </div>
+  <div class="ftr-main">
+    <div class="wrap ftr-grid">
+      <div class="f-brand">
+        <a class="brand" href="#" aria-label="Back to top">
+          <span class="logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.6 5.4 5.9.8-4.3 4.1 1 5.8L12 16.3 6.8 19.1l1-5.8L3.5 9.2l5.9-.8z"/></svg></span>
+          <span><b>Neuro</b><span class="b2">shiksha</span></span>
+        </a>
+        <p>Explore Neurogati’s collection of learning apps for children.</p>
+      </div>
+      <nav aria-label="Explore"><h3>Explore</h3><a href="#top">About</a><a href="#akshara">Akshara</a><a href="#vale-of-tales">Vale of Tales</a></nav>
+      <nav aria-label="Neurogati family"><h3>The family</h3><a href="https://www.neurogati.com/">Neurogati</a><a href="https://www.neurogati.com/neurovidya">Neurovidya</a><a href="https://www.neurogati.com/neuroleela">Neuroleela</a></nav>
+      <div class="f-say"><h3>Say hello</h3><a href="mailto:contactus@neurogati.com">contactus@neurogati.com</a><a href="https://www.linkedin.com/company/neurogati/">LinkedIn</a>
+        <a class="rocket" href="#top" aria-label="Back to top">🚀 <span>Back to top</span></a></div>
+    </div>
+    <div class="wrap legal"><span>© 2026 Neurogati. All rights reserved.</span><span><a href="https://www.neurogati.com/privacy">Privacy</a><a href="https://www.neurogati.com/terms">Terms</a></span></div>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -14,7 +14,7 @@ const pillars = [
   {
     name: "Neuroshiksha",
     subtitle: "Children’s Learning & Development",
-    detail: "Akshara · Early learning · Schools",
+    detail: "Akshara · Vale of Tales · Stories",
     href: "/neuroshiksha",
     image: "/images/redesign/akshara-home.jpg",
     alt: "Children learning through hands-on play",
