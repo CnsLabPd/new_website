@@ -78,9 +78,7 @@
     .starter-modes > p { margin-top:.5rem; max-width:850px; color:var(--muted); }
     .student-node { position:relative; display:flex; flex-direction:column; align-items:center; gap:.35rem; width:max-content; margin:2rem auto 0; color:var(--ink); font-weight:700; text-align:center; }
     .student-node::after { content:""; position:absolute; top:100%; left:50%; height:2rem; border-left:2px solid #a7c3be; }
-    .student-node .actor-mark { width:62px; height:62px; background:var(--teal); color:#fff; }
-    .student-node .actor-mark::before { width:15px; height:15px; top:12px; }
-    .student-node .actor-mark::after { width:29px; height:19px; bottom:10px; }
+    .student-node .mode-number { display:grid; place-items:center; width:62px; height:62px; border-radius:50%; background:var(--teal); color:#fff; font-size:2rem; line-height:1; }
     .mode-branches { position:relative; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(1rem,2.8vw,2.5rem); margin-top:4rem; }
     .mode-branches::before { content:""; position:absolute; top:-2rem; left:15.5%; right:15.5%; border-top:2px solid #a7c3be; }
     .mode-path { position:relative; display:flex; flex-direction:column; min-width:0; padding-top:.45rem; }
@@ -213,7 +211,7 @@
       <section class="starter-modes" aria-labelledby="starter-modes-title">
         <h3 id="starter-modes-title">Akshara – modes of usage</h3>
         <p>Akshara Starter supports learning at home, with a tutor or in school. Each mode gives children and the adults around them the right way to access activities and follow progress.</p>
-        <div class="student-node"><span class="actor-mark" aria-hidden="true"></span><span>Every child</span></div>
+        <div class="student-node"><span class="mode-number" aria-hidden="true">3</span><span>Three modes</span></div>
         <div class="mode-branches">
           <article class="mode-path home-path">
             <p class="mode-count">1 parent · 1 child</p>
