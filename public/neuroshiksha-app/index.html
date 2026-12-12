@@ -13,11 +13,9 @@
 [lang="hi"]{font-family:"Noto Sans Devanagari",Nunito,sans-serif}
 [lang="ta"]{font-family:"Noto Sans Tamil",Nunito,sans-serif}
 [lang="te"]{font-family:"Noto Sans Telugu",Nunito,sans-serif}
-.top{position:absolute;left:0;right:0;top:0}
 section{position:relative}
 
 /* App constellation */
-.top .wrap{justify-content:flex-end}
 .sky .name{
   display:inline-block;color:#ffdf82;text-decoration:none;
   font:700 clamp(36px,3.7vw,60px)/1.15 Georgia,"Times New Roman",serif;
@@ -37,7 +35,7 @@ section{position:relative}
   .sky{padding:120px 0 160px}
 }
 @media(max-width:700px){
-  .sky{background-image:url(images/sky-mobile.png);padding:clamp(210px,49vw,295px) 0 clamp(190px,44vw,275px)}
+  .sky{background-image:url(images/sky-mobile.png);padding:clamp(250px,49vw,295px) 0 clamp(210px,44vw,275px)}
   .sky .name{font-size:clamp(32px,9vw,44px)}
   .sky h1{font-size:clamp(29px,7.6vw,44px);text-wrap:balance}
   .sky p{max-width:85%;font-size:18px}
@@ -173,12 +171,6 @@ section{position:relative}
 </head>
 <body>
 <a class="skip" href="#top">Skip to content</a>
-
-<header class="top">
-  <div class="wrap">
-    <nav aria-label="Main"><a class="pill" href="#akshara">Browse apps</a></nav>
-  </div>
-</header>
 
 <main>
 <section class="sky" id="top" aria-labelledby="about">
