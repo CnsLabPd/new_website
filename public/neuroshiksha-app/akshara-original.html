@@ -90,6 +90,7 @@
     .path-tree { display:flex; flex-direction:column; align-items:center; justify-content:center; min-height:300px; margin-top:1rem; }
     .school-path .path-tree { justify-content:flex-start; }
     .actor { display:flex; flex-direction:column; align-items:center; gap:.3rem; min-width:0; color:var(--ink); font-size:.88rem; font-weight:700; line-height:1.2; text-align:center; }
+    .actor small { color:var(--muted); font-size:.66rem; font-weight:400; line-height:1.2; }
     .actor-mark { position:relative; display:block; width:52px; height:52px; border-radius:50%; background:#dcece8; color:var(--teal); }
     .actor-mark::before { content:""; position:absolute; top:10px; left:50%; width:13px; height:13px; border-radius:50%; background:currentColor; transform:translateX(-50%); }
     .actor-mark::after { content:""; position:absolute; bottom:9px; left:50%; width:25px; height:17px; border-radius:14px 14px 7px 7px; background:currentColor; transform:translateX(-50%); }
@@ -105,6 +106,7 @@
     .tree-leaves.two { grid-template-columns:repeat(2,minmax(0,1fr)); }
     .tree-leaves.three { grid-template-columns:repeat(3,minmax(0,1fr)); }
     .tree-teachers { display:grid; width:100%; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.35rem; }
+    .school-leaders { display:grid; width:100%; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.35rem; }
     .teacher-family { min-width:0; }
     .teacher-family .tree-lines { height:34px; }
     .teacher-family .actor { font-size:.75rem; }
@@ -207,56 +209,59 @@
       </article>
 
       <section class="starter-modes" aria-labelledby="starter-modes-title">
-        <h3 id="starter-modes-title">How Akshara Starter works</h3>
-        <p>Every child gets their own learning activities and progress record. What changes is who helps them learn.</p>
+        <h3 id="starter-modes-title">Akshara – modes of usage</h3>
+        <p>Akshara Starter supports learning at home, with a tutor or in school. Each mode gives children and the adults around them the right way to access activities and follow progress.</p>
         <div class="student-node"><span class="actor-mark" aria-hidden="true"></span><span>Every child</span></div>
         <div class="mode-branches">
           <article class="mode-path home-path">
             <p class="mode-count">1 parent · 1 child</p>
-            <h4>At home</h4>
+            <h4>Parent mode</h4>
             <div class="path-tree" role="group" aria-label="One parent guides one child at home">
               <div class="actor"><span class="actor-mark" aria-hidden="true"></span><span>Parent</span></div>
               <svg class="tree-lines" viewBox="0 0 300 44" preserveAspectRatio="none" aria-hidden="true"><path d="M150 0v44"/></svg>
               <div class="tree-leaves one"><div class="actor child"><span class="actor-mark" aria-hidden="true"></span><span>Child</span></div></div>
             </div>
-            <p class="mode-explain">A parent chooses activities and practises alongside their child.</p>
+            <p class="mode-explain">A parent works one-on-one with their child, choosing activities and practising together.</p>
             <p class="progress-note"><span><strong>Progress stays personal</strong>The parent can see what their child has tried and what to revisit.</span></p>
           </article>
           <article class="mode-path tutor-path">
             <p class="mode-count">1 tutor · many children</p>
-            <h4>With a tutor</h4>
-            <div class="path-tree" role="group" aria-label="One tutor guides multiple children, each with a separate progress record">
-              <div class="actor"><span class="actor-mark" aria-hidden="true"></span><span>Tutor</span></div>
+            <h4>Tutor mode</h4>
+            <div class="path-tree" role="group" aria-label="A tutor has a login and guides a cohort of children; each child has an individual login and progress record">
+              <div class="actor"><span class="actor-mark" aria-hidden="true"></span><span>Tutor</span><small>Own login</small></div>
               <svg class="tree-lines" viewBox="0 0 300 44" preserveAspectRatio="none" aria-hidden="true"><path d="M150 0v22 M50 22h200 M50 22v22 M150 22v22 M250 22v22"/></svg>
               <div class="tree-leaves three">
-                <div class="actor child"><span class="actor-mark" aria-hidden="true"></span><span>Child 1</span></div>
-                <div class="actor child"><span class="actor-mark" aria-hidden="true"></span><span>Child 2</span></div>
-                <div class="actor child"><span class="actor-mark" aria-hidden="true"></span><span>Child 3</span></div>
+                <div class="actor child"><span class="actor-mark" aria-hidden="true"></span><span>Child 1</span><small>Own login</small></div>
+                <div class="actor child"><span class="actor-mark" aria-hidden="true"></span><span>Child 2</span><small>Own login</small></div>
+                <div class="actor child"><span class="actor-mark" aria-hidden="true"></span><span>Child 3</span><small>Own login</small></div>
               </div>
             </div>
-            <p class="mode-explain">A tutor can guide many children, individually or in small groups.</p>
+            <p class="mode-explain">A tutor works with a cohort of children. The tutor and every child in the cohort have individual logins.</p>
             <p class="progress-note"><span><strong>Progress for every child</strong>The tutor can see each child’s progress analytics, review their performance and plan what to practise next.</span></p>
           </article>
           <article class="mode-path school-path">
-            <p class="mode-count">1 admin · many teachers · many children</p>
-            <h4>At school</h4>
-            <div class="path-tree" role="group" aria-label="One school admin manages teachers; each teacher guides multiple children and follows each child's progress">
-              <div class="actor admin"><span class="actor-mark" aria-hidden="true"></span><span>School admin</span></div>
-              <svg class="tree-lines" viewBox="0 0 300 44" preserveAspectRatio="none" aria-hidden="true"><path d="M150 0v22 M75 22h150 M75 22v22 M225 22v22"/></svg>
+            <p class="mode-count">Principal &amp; admin · teachers · children</p>
+            <h4>School mode</h4>
+            <div class="path-tree" role="group" aria-label="Principal and school admin oversee teachers; each teacher has an individual login and a cohort of children with individual logins">
+              <div class="school-leaders">
+                <div class="actor admin"><span class="actor-mark" aria-hidden="true"></span><span>Principal</span></div>
+                <div class="actor admin"><span class="actor-mark" aria-hidden="true"></span><span>School admin</span></div>
+              </div>
+              <svg class="tree-lines" viewBox="0 0 300 44" preserveAspectRatio="none" aria-hidden="true"><path d="M75 0v14 M225 0v14 M75 14h150 M150 14v15 M75 29h150 M75 29v15 M225 29v15"/></svg>
               <div class="tree-teachers">
                 <div class="teacher-family">
-                  <div class="actor teacher"><span class="actor-mark" aria-hidden="true"></span><span>Teacher 1</span></div>
+                  <div class="actor teacher"><span class="actor-mark" aria-hidden="true"></span><span>Teacher 1</span><small>Own login</small></div>
                   <svg class="tree-lines" viewBox="0 0 150 34" preserveAspectRatio="none" aria-hidden="true"><path d="M75 0v17 M37.5 17h75 M37.5 17v17 M112.5 17v17"/></svg>
-                  <div class="tree-leaves two"><div class="actor child"><span class="actor-mark" aria-hidden="true"></span><span>Child</span></div><div class="actor child"><span class="actor-mark" aria-hidden="true"></span><span>Child</span></div></div>
+                  <div class="tree-leaves two"><div class="actor child"><span class="actor-mark" aria-hidden="true"></span><span>Child</span><small>Own login</small></div><div class="actor child"><span class="actor-mark" aria-hidden="true"></span><span>Child</span><small>Own login</small></div></div>
                 </div>
                 <div class="teacher-family">
-                  <div class="actor teacher"><span class="actor-mark" aria-hidden="true"></span><span>Teacher 2</span></div>
+                  <div class="actor teacher"><span class="actor-mark" aria-hidden="true"></span><span>Teacher 2</span><small>Own login</small></div>
                   <svg class="tree-lines" viewBox="0 0 150 34" preserveAspectRatio="none" aria-hidden="true"><path d="M75 0v17 M37.5 17h75 M37.5 17v17 M112.5 17v17"/></svg>
-                  <div class="tree-leaves two"><div class="actor child"><span class="actor-mark" aria-hidden="true"></span><span>Child</span></div><div class="actor child"><span class="actor-mark" aria-hidden="true"></span><span>Child</span></div></div>
+                  <div class="tree-leaves two"><div class="actor child"><span class="actor-mark" aria-hidden="true"></span><span>Child</span><small>Own login</small></div><div class="actor child"><span class="actor-mark" aria-hidden="true"></span><span>Child</span><small>Own login</small></div></div>
                 </div>
               </div>
             </div>
-            <p class="mode-explain">The admin manages teacher access. Each teacher guides their own student groups.</p>
+            <p class="mode-explain">The principal and school admin sit above the teachers. Each teacher has an individual login and a cohort of children; every child has an individual login too.</p>
             <p class="progress-note"><span><strong>Progress across the school</strong>Each teacher can see and analyse progress for every child in their group. The school admin can see progress across all teachers and students.</span></p>
           </article>
         </div>
